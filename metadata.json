@@ -1,0 +1,6 @@
+{
+  "name": "MOBIX AI Assistant",
+  "description": "Professional ChatGPT-style AI chatbot powered by Gemini with voice features, markdown support, code highlighting, and chat history.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
